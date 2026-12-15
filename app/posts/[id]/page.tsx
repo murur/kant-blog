@@ -21,12 +21,12 @@ export default async function PostPage({ params }: PageProps<"/posts/[id]">) {
 // Form 태그
 /**
  * <form>
- * <input name="userId" Value="" />
- * <input name="email" Value="" />
- * <input name="userName" Value="" />
- * <bitton type="submit">저장</button>
+ * <input name="userId" value="" />
+ * <input name="email" value="" />
+ * <input name="userName" value="" />
+ * <button type="submit" onClick="자바스크립트">저장</button>
  * </form>
  * GET / POST
- * GET  http://kant-shop.com/userId=zack&email=my.gmail.com&userName=LJH
+ * GET http://kant-shop.com/userId=zack&email=my@gmail.com&userName=LJH
  * POST http://kant-shop.com
  */
