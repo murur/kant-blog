@@ -10,7 +10,7 @@ export default function AboutPage() {
        * lazy : 스코롤 다운했을 때 이미지 근처를 랜더링할 때 로딩
        */}
       <Image
-        src="/images/profile.png"
+        src="/images/mainimage.jpg?"
         alt="개발자 프로필 사진"
         width={200}
         height={160}

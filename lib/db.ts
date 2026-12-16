@@ -1,8 +1,6 @@
 import "server-only";
 import { Pool } from "pg";
 import { readFileSync } from "node:fs";
-import { rejects } from "node:assert";
-import { error } from "node:console";
 
 const connectionString = process.env.DATABASE_URL;
 const caPATH = process.env.DATABASE_CA_PATH;
